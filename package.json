@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@adiwajshing/baileys": "^4.4.0",
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc.3",
+    "axios": "^1.12.2",
+    "firebase-admin": "^13.5.0",
+    "node-fetch": "^2.7.0",
+    "nodemailer": "^7.0.6",
+    "pg": "^8.16.3",
+    "pino": "^9.11.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "scripts": {
+    "conectar": "node conectar.js",
+    "enviar": "node enviar_mensagens.js",
+    "install-deps": "npm install"
+  }
+}

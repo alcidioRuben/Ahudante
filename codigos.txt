@@ -1,0 +1,5 @@
+remetente = "alcidioruben525@gmail.com";
+senha = "vfpi tgrx hafa drgc"; // app password do Gmail
+
+remetente = "amsyncoficil@gmail.com";
+senha = "hghg ludg fhqf svje"; // app password do Gmail
